@@ -2,7 +2,7 @@
 
 This project demonstrates the use of Node.js with MongoDB Atlas.
 
-## Technologies
+## NoSQL 
 - JavaScript (Node.js)
 - MongoDB Atlas
 
