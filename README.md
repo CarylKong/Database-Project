@@ -1,10 +1,11 @@
-# MongoDB JavaScript Project 
+# MongoDB (JavaScript)
 
 This project demonstrates the use of Node.js with MongoDB Atlas.
 
 ## NoSQL 
 - JavaScript (Node.js)
 - MongoDB Atlas
+- Terminal (Windows)
 
 ## How to Run
 1. Install Node.js
